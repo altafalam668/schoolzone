@@ -1,0 +1,455 @@
+.attendance-page {
+    width: 100%;
+    color: #1b2d45;
+}
+
+.attendance-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.attendance-eyebrow {
+    color: #3274cb;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.attendance-heading h1 {
+    font-size: 25px;
+    margin: 9px 0;
+}
+
+.attendance-heading p {
+    font-size: 12px;
+    color: #8794a6;
+}
+
+.attendance-date-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    border: 1px solid #e5ebf2;
+    padding: 11px 14px;
+    border-radius: 8px;
+    color: #52708f;
+    font-size: 12px;
+}
+
+.attendance-selection {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 11px;
+    margin-bottom: 20px;
+}
+
+.attendance-selection label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #53657b;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.attendance-selection input,
+.attendance-selection select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    background: white;
+    color: #263b54;
+    border: 1px solid #e1e7ef;
+    border-radius: 7px;
+    outline: none;
+    font-size: 12px;
+}
+
+.attendance-selection input:focus,
+.attendance-selection select:focus {
+    border-color: #3274cb;
+}
+
+.attendance-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.attendance-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 10px;
+}
+
+.attendance-stat-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+}
+
+.attendance-stat-icon.blue {
+    background: #e9f1ff;
+    color: #3274cb;
+}
+
+.attendance-stat-icon.green {
+    background: #e5f7ef;
+    color: #21966a;
+}
+
+.attendance-stat-icon.red {
+    background: #fff0f0;
+    color: #dc5d5d;
+}
+
+.attendance-stat-icon.orange {
+    background: #fff4e5;
+    color: #d88b24;
+}
+
+.attendance-stat-card span {
+    color: #8794a6;
+    font-size: 11px;
+}
+
+.attendance-stat-card h2 {
+    margin-top: 5px;
+    font-size: 23px;
+}
+
+.attendance-panel {
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 11px;
+    overflow: hidden;
+}
+
+.attendance-toolbar {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.attendance-toolbar h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.attendance-toolbar p {
+    font-size: 11px;
+    color: #8794a6;
+}
+
+.attendance-toolbar-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.attendance-secondary-btn,
+.attendance-present-btn,
+.attendance-save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: none;
+    padding: 10px 13px;
+    border-radius: 7px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.attendance-secondary-btn {
+    color: #53657b;
+    background: #f1f4f8;
+}
+
+.attendance-present-btn {
+    color: #16865d;
+    background: #e6f7ef;
+}
+
+.attendance-save-btn {
+    color: white;
+    background: #174b79;
+    padding: 12px 17px;
+}
+
+.attendance-secondary-btn:disabled,
+.attendance-present-btn:disabled,
+.attendance-save-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.attendance-filters {
+    padding: 0 20px 17px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.attendance-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 0 11px;
+    border: 1px solid #e4eaf1;
+    border-radius: 7px;
+    color: #8794a6;
+    max-width: 350px;
+    width: 100%;
+}
+
+.attendance-search input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 11px 0;
+    font-size: 11px;
+}
+
+.attendance-filters select {
+    border: 1px solid #e4eaf1;
+    background: white;
+    color: #53657b;
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 11px;
+}
+
+.attendance-table-scroll {
+    overflow-x: auto;
+}
+
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.attendance-table th {
+    padding: 14px;
+    background: #f7f9fc;
+    color: #8391a3;
+    font-size: 10px;
+}
+
+.attendance-table td {
+    padding: 14px;
+    border-bottom: 1px solid #edf0f4;
+    color: #697b91;
+    font-size: 11px;
+}
+
+.attendance-student {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.attendance-student strong {
+    color: #263b54;
+}
+
+.attendance-avatar {
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #e9f1ff;
+    color: #3274cb;
+    font-weight: bold;
+}
+
+.attendance-status-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.status-btn {
+    border: 1px solid transparent;
+    padding: 7px 9px;
+    border-radius: 6px;
+    font-size: 10px;
+    cursor: pointer;
+    background: #f3f5f8;
+    color: #758397;
+}
+
+.status-btn.present.active {
+    background: #e5f7ef;
+    border-color: #a8e3c6;
+    color: #16865d;
+}
+
+.status-btn.absent.active {
+    background: #fff0f0;
+    border-color: #f2baba;
+    color: #d34d4d;
+}
+
+.status-btn.late.active {
+    background: #fff4e5;
+    border-color: #f1d09e;
+    color: #bb791e;
+}
+
+.status-btn.leave.active {
+    background: #f1eaff;
+    border-color: #d4c2fa;
+    color: #8158bd;
+}
+
+.attendance-monthly {
+    color: #16865d;
+    font-weight: 600;
+}
+
+.attendance-empty {
+    padding: 55px 20px;
+    text-align: center;
+    color: #8794a6;
+}
+
+.attendance-empty h3 {
+    color: #263b54;
+    margin: 12px 0 7px;
+}
+
+.attendance-empty p {
+    font-size: 12px;
+}
+
+.attendance-footer {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    color: #8794a6;
+    font-size: 11px;
+}
+
+.attendance-save-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.attendance-saved {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #16865d;
+}
+
+.attendance-summary {
+    margin-top: 20px;
+    background: white;
+    border: 1px solid #e9edf3;
+    border-radius: 11px;
+    padding: 20px;
+}
+
+.attendance-summary span {
+    font-size: 11px;
+    color: #8794a6;
+}
+
+.attendance-summary h2 {
+    font-size: 28px;
+    margin: 7px 0;
+    color: #16865d;
+}
+
+.attendance-summary p {
+    color: #8794a6;
+    font-size: 11px;
+}
+
+.attendance-progress {
+    height: 9px;
+    background: #edf1f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 17px 0;
+}
+
+.attendance-progress-fill {
+    height: 100%;
+    background: #21966a;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.attendance-summary-legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.attendance-summary-legend span {
+    color: #53657b;
+}
+
+@media (max-width: 850px) {
+    .attendance-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .attendance-heading,
+    .attendance-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .attendance-selection {
+        grid-template-columns: 1fr;
+    }
+    .attendance-filters {
+        flex-direction: column;
+    }
+    .attendance-search {
+        max-width: none;
+    }
+    .attendance-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 420px) {
+    .attendance-stats {
+        grid-template-columns: 1fr;
+    }
+    .attendance-date-label {
+        width: 100%;
+    }
+    .attendance-summary-legend {
+        gap: 10px;
+    }
+}
